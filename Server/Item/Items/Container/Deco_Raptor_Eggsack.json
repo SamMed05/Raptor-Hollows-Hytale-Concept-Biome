@@ -1,0 +1,106 @@
+{
+  "TranslationProperties": {
+    "Name": "server.items.Deco_Raptor_Eggsacks.name"
+  },
+  "Icon": "Icons/ItemsGenerated/Deco_Raptor_Eggsack.png",
+  "Categories": [
+    "Items"
+  ],
+  "BlockType": {
+    "DrawType": "Model",
+    "CustomModel": "Blocks/Miscellaneous/Nest_Raptor.blockymodel",
+    "CustomModelTexture": [
+      {
+        "Weight": 1,
+        "Texture": "Blocks/Miscellaneous/Nest_Texture.png"
+      }
+    ],
+    "VariantRotation": "None",
+    "Material": "Solid",
+    "InteractionHint": "server.interactionHints.burst",
+    "Interactions": {
+      "Use": {
+        "Interactions": [
+          "Block_Raptor_Nest_Eggsacks_Burst"
+        ]
+      },
+      "CollisionEnter": {
+        "Interactions": [
+          "Block_Raptor_Nest_Eggsacks_Burst"
+        ]
+      }
+    },
+    "State": {
+      "Definitions": {
+        "On": {
+          "AmbientSoundEventId": "SFX_Eggsac_Active"
+        },
+        "Off": {
+          "InteractionHint": "",
+          "HitboxType": "Block_Half",
+          "AmbientSoundEventId": null,
+          "CustomModelAnimation": null,
+          "CustomModel": "Blocks/Miscellaneous/Nest_Raptor.blockymodel",
+          "CustomModelTexture": [
+            {
+              "Weight": 1,
+              "Texture": "Blocks/Miscellaneous/Nest_Raptor_Texture_Broken.png"
+            }
+          ],
+          "Gathering": {
+            "Soft": {
+              "DropList": {}
+            }
+          },
+          "CustomModelScale": 2.5
+        }
+      }
+    },
+    "ParticleColor": "#d5ca6e",
+    "HitboxType": "Full",
+    "Opacity": "Transparent",
+    "Light": {
+      "Radius": 5,
+      "Color": "#987"
+    },
+    "Flags": {},
+    "RandomRotation": "YawStep1",
+    "Gathering": {
+      "Soft": {}
+    },
+    "BlockParticleSetId": "Stone",
+    "Support": {
+      "Down": [
+        {
+          "FaceType": "Full"
+        }
+      ]
+    },
+    "CustomModelAnimation": "Blocks/Miscellaneous/EggSacks_Raptor_Idle.blockyanim",
+    "BlockSoundSetId": "Cocoon",
+    "PhysicalMaterialId": "Foliage",
+    "AmbientSoundEventId": "SFX_Eggsac_Active",
+    "Looping": true,
+    "TextureComputedColor": "#534b3f",
+    "CustomModelScale": 2.5
+  },
+  "PlayerAnimationsId": "Block",
+  "Tags": {
+    "Type": [
+      "Deco"
+    ]
+  },
+  "ItemSoundSetId": "ISS_Blocks_Wood",
+  "IconProperties": {
+    "Scale": 0.8,
+    "Rotation": [
+      22.5,
+      45,
+      22.5
+    ],
+    "Translation": [
+      0,
+      -9
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "Priority": 50,
+  "MusicContainer": "MC_Raptor_Hollows_Jungle",
+  "Conditions": {
+    "EnvironmentTagPattern": {
+      "Op": "Equals",
+      "Tag": "Raptor_Hollows"
+    }
+  }
+}

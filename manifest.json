@@ -1,0 +1,13 @@
+{
+  "Group": "SAMPL3R",
+  "Name": "Raptor_Hollows_SAMPL3R",
+  "Version": "1.0.0",
+  "Authors": [],
+  "ServerVersion": "*",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "LoadBefore": {},
+  "DisabledByDefault": false,
+  "IncludesAssetPack": false,
+  "SubPlugins": []
+}

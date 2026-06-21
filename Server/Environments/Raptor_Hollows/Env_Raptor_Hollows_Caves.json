@@ -1,0 +1,155 @@
+{
+  "SpawnDensity": 0.9,
+  "WeatherForecasts": {
+    "0": [
+      {
+        "WeatherId": "Raptor_Hollows_Caves",
+        "Weight": 100
+      }
+    ],
+    "1": [
+      {
+        "WeatherId": "Raptor_Hollows_Caves",
+        "Weight": 100
+      }
+    ],
+    "2": [
+      {
+        "WeatherId": "Raptor_Hollows_Caves",
+        "Weight": 100
+      }
+    ],
+    "3": [
+      {
+        "WeatherId": "Raptor_Hollows_Caves",
+        "Weight": 100
+      }
+    ],
+    "4": [
+      {
+        "WeatherId": "Raptor_Hollows_Caves",
+        "Weight": 100
+      }
+    ],
+    "5": [
+      {
+        "WeatherId": "Raptor_Hollows_Caves",
+        "Weight": 100
+      }
+    ],
+    "6": [
+      {
+        "WeatherId": "Raptor_Hollows_Caves",
+        "Weight": 100
+      }
+    ],
+    "7": [
+      {
+        "WeatherId": "Raptor_Hollows_Caves",
+        "Weight": 100
+      }
+    ],
+    "8": [
+      {
+        "WeatherId": "Raptor_Hollows_Caves",
+        "Weight": 100
+      }
+    ],
+    "9": [
+      {
+        "WeatherId": "Raptor_Hollows_Caves",
+        "Weight": 100
+      }
+    ],
+    "10": [
+      {
+        "WeatherId": "Raptor_Hollows_Caves",
+        "Weight": 100
+      }
+    ],
+    "11": [
+      {
+        "WeatherId": "Raptor_Hollows_Caves",
+        "Weight": 100
+      }
+    ],
+    "12": [
+      {
+        "WeatherId": "Raptor_Hollows_Caves",
+        "Weight": 100
+      }
+    ],
+    "13": [
+      {
+        "WeatherId": "Raptor_Hollows_Caves",
+        "Weight": 100
+      }
+    ],
+    "14": [
+      {
+        "WeatherId": "Raptor_Hollows_Caves",
+        "Weight": 100
+      }
+    ],
+    "15": [
+      {
+        "WeatherId": "Raptor_Hollows_Caves",
+        "Weight": 100
+      }
+    ],
+    "16": [
+      {
+        "WeatherId": "Raptor_Hollows_Caves",
+        "Weight": 100
+      }
+    ],
+    "17": [
+      {
+        "WeatherId": "Raptor_Hollows_Caves",
+        "Weight": 100
+      }
+    ],
+    "18": [
+      {
+        "WeatherId": "Raptor_Hollows_Caves",
+        "Weight": 100
+      }
+    ],
+    "19": [
+      {
+        "WeatherId": "Raptor_Hollows_Caves",
+        "Weight": 100
+      }
+    ],
+    "20": [
+      {
+        "WeatherId": "Raptor_Hollows_Caves",
+        "Weight": 100
+      }
+    ],
+    "21": [
+      {
+        "WeatherId": "Raptor_Hollows_Caves",
+        "Weight": 100
+      }
+    ],
+    "22": [
+      {
+        "WeatherId": "Raptor_Hollows_Caves",
+        "Weight": 100
+      }
+    ],
+    "23": [
+      {
+        "WeatherId": "Raptor_Hollows_Caves",
+        "Weight": 100
+      }
+    ]
+  },
+  "Tags": {
+    "Raptor_Hollows": [
+      "Raptor_Hollows"
+    ]
+  },
+  "WaterTint": "#52b399"
+}

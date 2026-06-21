@@ -1,0 +1,32 @@
+{
+  "Environments": [
+    "Env_Raptor_Hollows",
+    "Env_Raptor_Hollows_Caves"
+  ],
+  "NPCs": [
+    {
+      "Weight": 1,
+      "SpawnBlockSet": "Soil",
+      "Id": "Rex_Cave"
+    },
+    {
+      "Weight": 10,
+      "SpawnBlockSet": "Soil",
+      "Id": "Raptor_Cave"
+    },
+    {
+      "Weight": 10,
+      "SpawnBlockSet": "Soil",
+      "Id": "Snapdragon"
+    },
+    {
+      "Weight": 10,
+      "SpawnBlockSet": "Soil",
+      "Id": "Pterodactyl"
+    }
+  ],
+  "DayTimeRange": [
+    6,
+    18
+  ]
+}
